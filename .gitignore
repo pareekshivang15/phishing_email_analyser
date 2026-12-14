@@ -1,0 +1,21 @@
+# Virtual environments
+venv/
+env/
+enviorment/
+phishing_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE files
+.vscode/
+
+# Local data
+data/*.csv
+
+# Environment variables
+.env
